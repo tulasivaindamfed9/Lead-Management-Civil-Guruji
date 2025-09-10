@@ -1,0 +1,42 @@
+.lead-form {
+  max-width: 600px;
+  margin: auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.card-title {
+  color: #2c3e50;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+
+header {
+  background-color: #f8f9fa;
+}
+
+header h1 {
+  color: #343a40;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+
+.custom-header {
+  background-color: #ecfc94; /* Light bluish-gray */
+}
+
+.custom-header h1 {
+  color: #2c3e50;
+}
+
+.custom-header p {
+  font-style: italic;
+  font-size: 1.5rem;
+  font-weight: 300;
+}
